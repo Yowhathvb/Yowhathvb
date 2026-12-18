@@ -39,7 +39,6 @@ companies_and_ventures:
     "PT Our Digital Media Utama (Founder)",
     "Commistra (commistra.com)",
     "We Smart POS by DSN (wsp.dsndc.id)",
-    "Vodeco (vodeco.co.id)",
   ]
 
 fields_of_interests:
